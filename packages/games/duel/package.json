@@ -18,6 +18,6 @@
   "devDependencies": {
     "@roundhouse/game-testkit": "workspace:*",
     "typescript": "^5.7.0",
-    "vitest": "^5.1.1"
+    "vitest": "^5.1.2"
   }
 }
